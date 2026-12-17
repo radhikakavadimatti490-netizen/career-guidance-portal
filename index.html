@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Career Guidance Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{margin:0;font-family:Arial;background:#f1f4ff;color:#222}
+header{background:#283593;color:white;text-align:center;padding:25px}
+nav{background:#3949ab;padding:15px;text-align:center}
+nav a{color:white;text-decoration:none;margin:8px}
+.hero{text-align:center;padding:35px 12px;background:#e8eaf6}
+input{padding:12px;width:75%;max-width:350px;border:1px solid #aaa;border-radius:6px}
+button{padding:12px;background:#3949ab;color:white;border:0;border-radius:6px}
+.card{background:white;margin:15px;padding:20px;border-radius:12px}
+footer{background:#283593;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>Career Guidance Portal</h1>
+<p>Build Your Future With Us</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#careers">Careers</a>
+  <a href="#government">Government Jobs</a>
+<a href="#courses">Courses</a>
+  <a href="#scholarships">Scholarships</a>
+<a href="#about">About</a> <a href="#quiz">Career Quiz</a>
+  <a href="#contact">Contact Us</a>
+</nav>
+<section class="hero" id="home">
+<h2>Discover Your Future Career</h2>
+<p>Find the right career and achieve your dreams.</p>
+<input id="search" placeholder="Search careers...">
+<button onclick="searchCareer()">Search</button>
+<p id="message"></p>
+</section>
+<h2 id="careers" style="text-align:center">Explore Opportunities</h2>
+<div class="card"><h3>Government Jobs</h3><p>Explore government job opportunities.</p></div>
+<div class="card"><h3>Private Careers</h3><p>Discover private sector careers.</p></div>
+<div class="card" id="courses"><h3>Skill Development</h3><p>Learn new skills for your future.</p></div>
+<div class="card"><h3>Scholarships</h3><p>Discover educational scholarships.</p></div>
+
+<script>
+function searchCareer(){
+let value=document.getElementById("search").value.toLowerCase();
+let cards=document.querySelectorAll(".card");
+let count=0;
+cards.forEach(card=>{
+let match=card.innerText.toLowerCase().includes(value);
+card.style.display=match?"block":"none";
+if(match)count++;
+});
+document.getElementById("message").innerText=value===""?"Please enter a search term":count+" result(s) found";
+}
+</script>
+ <section id="government">
+<h2>Government Jobs in India</h2>
+
+<div class="card">
+<h3>UPSC</h3>
+<p>Qualification: Graduation</p>
+<a href="https://upsc.gov.in/">Official Website</a>
+</div>
+
+<div class="card">
+<h3>SSC</h3>
+<p>Qualification: Depends on the post (10th, 12th or Graduation).</p>
+<a href="https://ssc.gov.in/">Official Website</a>
+</div>
+
+<div class="card">
+<h3>Railway Jobs</h3>
+<p>Qualification: Depends on the post.</p>
+<a href="https://www.rrbapply.gov.in/">Official Website</a>
+</div>
+
+<div class="card">
+<h3>Banking Jobs</h3>
+<p>Qualification: Usually Graduation for major PO and Clerk exams.</p>
+<a href="https://www.ibps.in/">Official Website</a>
+</div>
+
+</> 
+  <section>
+<h2>Private Job Opportunities</h2>
+
+<div class="card">
+<h3>Software Developer</h3>
+<p>Qualification: BCA, B.Tech or related degree.</p>
+<p>Skills: Java, Python, Programming.</p>
+</div>
+
+<div class="card">
+<h3>Web Developer</h3>
+<p>Qualification: Any relevant degree or skills.</p>
+<p>Skills: HTML, CSS, JavaScript.</p>
+</div>
+
+<div class="card">
+<h3>Data Analyst</h3>
+<p>Qualification: Relevant degree or certification.</p>
+<p>Skills: Excel, SQL, Python.</p>
+</div>
+
+<div class="card">
+<h3>Digital Marketing</h3>
+<p>Qualification: Varies by employer.</p>
+<p>Skills: SEO, Social Media, Marketing.</p>
+</div>
+
+<div class="card">
+<h3>Customer Support</h3>
+<p>Qualification: Depends on company.</p>
+<p>Skills: Communication, English, Computer Basics.</p>
+</div>
+
+</section>
+  <section>
+<h2>Courses & Skill Development</h2>
+
+<div class="card">
+<h3>Python Programming</h3>
+<p>Learn programming and coding basics.</p>
+</div>
+
+<div class="card">
+<h3>Web Development</h3>
+<p>Learn HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="card">
+<h3>Digital Marketing</h3>
+<p>Learn SEO and social media marketing.</p>
+</div>
+
+<div class="card">
+<h3>Data Science</h3>
+<p>Learn data analysis and Python.</p>
+</div>
+
+<div class="card">
+<h3>Communication Skills</h3>
+<p>Improve English and communication.</p>
+</div>
+
+  </section >
+ <section id="scholarships"> 
+<h2>Scholarship Opportunities</h2>
+
+<div class="card">
+<h3>National Scholarships</h3>
+<p>Financial support for eligible students.</p>
+<a href="https://scholarships.gov.in/">Apply Here</a>
+</div>
+
+<div class="card">
+<h3>Merit Scholarships</h3>
+<p>Scholarships for students with good academic performance.</p>
+</div>
+
+<div class="card">
+<h3>Post Matric Scholarships</h3>
+<p>Financial assistance for eligible students after Class 10.</p>
+</div>
+
+<div class="card">
+<h3>State Scholarships</h3>
+<p>Explore scholarship schemes offered by state governments.</p>
+</div>
+
+  <section id="about">
+<h2>About Our Portal</h2>
+
+<p>
+Career Guidance and Information Portal helps
+students choose the right career path.
+</p>
+
+<p>
+Our website provides information about
+government jobs, private jobs, courses,
+scholarships and skill development.
+</p>
+
+<h3>Our Mission</h3>
+<p>To help students build a successful future.</p>
+
+</section>
+  <footer style="background:#283593;color:white;text-align:center;padding:25px;">
+
+<h3>Career Guidance Portal</h3>
+
+<p>Build Your Future With Us</p>
+
+<p>Helping Students Choose Better Careers.</p>
+
+<p>Community Project 2026</p>
+
+<p>© All Rights Reserved</p>
+
+</footer>
+  <section id="quiz">
+  <h2>Career Interest Quiz</h2>
+  <p>What type of work do you enjoy most?</p>
+
+  <select id="careerChoice">
+    <option value="">Select your interest</option>
+    <option value="Technology">Technology and Computers</option>
+    <option value="Government">Government Service</option>
+    <option value="Business">Business and Management</option>
+    <option value="Creative">Creative Work and Design</option>
+    <option value="Science">Science and Research</option>
+  </select>
+
+  <br><br>
+  <button onclick="showCareer()">Find My Career</button>
+  <p id="careerResult"></p>
+</section>
+
+<script>
+function showCareer() {
+  let choice = document.getElementById("careerChoice").value;
+  let result = document.getElementById("careerResult");
+
+  if (choice === "") {
+    result.innerHTML = "Please select your interest.";
+  } else {
+    result.innerHTML = "Your suggested career area is: " + choice;
+  }
+}
+</script>
+   <section id="contact">
+  <h2>Contact Us</h2>
+  <p>Have questions? Get in touch with us.</p>
+
+  <form>
+    <input type="text" placeholder="Enter Your Name" required>
+    <br><br>
+    <input type="email" placeholder="Enter Your Email" required>
+    <br><br>
+    <textarea placeholder="Write Your Message" style="width: 100%; height: 120px; padding: 15px; box-sizing: border-box;"></textarea>
+    <br><br>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+</body>
+</html>
